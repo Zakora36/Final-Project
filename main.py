@@ -26,6 +26,14 @@ def load_cases():
 
     return case_info
 
+def billing_calculation(case_number, hours):
+
+    rate = case_info[case_number]["Billing Rate"]
+
+    amount = hours * rate
+
+    return amount
+
 def load_transactions():
     global transactions
     transactions = []
@@ -38,14 +46,14 @@ def load_transactions():
                 line = line.strip()
 
                 case_number, date, hours, description, amount = line.split(",")
-
+                hours = float(hours)
+                amount = billing_calculation(case_number, hours)
                 transactions.append({
                     "Case Number": case_number,
                     "Date": date,
                     "Hours": float(hours),
                     "Description": description,
-                    "Amount": float(amount)
-                })
+                    "Amount": float(amount)})
 
     except FileNotFoundError:
         print("No existing transaction file found.")
@@ -162,6 +170,56 @@ def show_clients():
         print(f"Billing Rate: ${details['Billing Rate']:.2f}")
 
 
+def report():
+    if not transactions:
+        print("No transactions available to generate a report.")
+        return
+    total_hours = 0
+    total_revenue = 0
+    case_revenue = {}
+
+     # Calculate totals and group revenue by case
+    max_case_rev = 0
+    highest_case = ""
+    for transaction in transactions:
+
+        case_number = transaction["Case Number"]
+        hours = transaction["Hours"]
+        amount = transaction["Amount"]
+       
+        total_hours += hours
+        total_revenue += amount
+
+        if case_number not in case_revenue:
+            case_revenue[case_number] = 0
+
+        case_revenue[case_number] += amount
+        if case_revenue[case_number] > max_case_rev:
+            highest_case = case_number
+    # Calculate averages
+    total_transactions = len(transactions)
+    average_transaction = total_revenue / total_transactions
+#---------------------------------------------
+    print("\n======= LEGAL BILLING REPORT =======")
+    print(f"Total Transactions: {total_transactions}")
+    print(f"Total Hours: {total_hours:.2f}")
+    print(f"Total Revenue: ${total_revenue:.2f}")
+    print(f"Average Transaction: ${average_transaction:.2f}")
+
+    print("\n======= TOP REVENUE CASE =======")
+    print(f"Case Number: {highest_case}")
+    print(f"Revenue Generated: ${case_revenue[highest_case]:.2f}")
+
+    print("\n======= REVENUE BY CASE =======")
+
+    for case_number, revenue in case_revenue.items():
+        print(f"{case_number}: ${revenue:.2f}")
+
+
+
+
+
+
 
 #Display the menu options to user    
 def show_menu():
@@ -171,7 +229,7 @@ def show_menu():
     print("3. Record or Update Billing Rate")
     print("4. Show Client Transactions")
     print("5. Show Total Hours by Billing Rate")
-    print("6. Show Monthly Gross Income")
+    print("6. Show Monthly report")
     print("7. Start New Month")
     print("8. View Previous Month")
     print("9. Show Annual Billing Report")
@@ -199,7 +257,7 @@ while True:
     elif menu_option == "5":
         print("Coming soon")
     elif menu_option == "6":
-        print("Coming soon")   
+        report() 
     elif menu_option == "7":
         print("Coming soon")   
     elif menu_option == "8":
@@ -215,3 +273,6 @@ while True:
         break
     else:
         print("Please enter the commands number(1-11)")
+
+#Need add client button 
+#need update client button
