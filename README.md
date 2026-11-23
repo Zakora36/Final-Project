@@ -19,10 +19,10 @@ How much gross billable revenue has the firm generated this month, and how does 
 3. Record or Update Billing Rate
 4. Show Client Transactions
 5. Show Total Hours by Billing Rate
-6. Show Monthly Gross Income
+6. Show Monthly report
 7. Start New Month
 8. View Previous Month
-9. Show Annual Billing Report
+9. Show Chart
 10. Run 30-Day Billing Simulation
 11. Save and Exit
 
@@ -32,6 +32,15 @@ How much gross billable revenue has the firm generated this month, and how does 
 - 'reports.py' - In progress (report functions)
 - 'simulation.py'- In progress (simulation functions)
 - 'transactions.csv' - transaction data
+- 'revenue_by_case.png' - Chart comparing revenue earned between cases
+- 'revenue_over_time.png' - Chart showing the progression of the lawfirms revenue
+
+## Charts
+![Compares revenue between cases](revenue_by_case.png)
+Case #CR-23455 has made more revenue then the two others thus far, could depend on type of case, location, or billing rate.
+
+![Progression of revenue over time](revenue_over_time.png)
+The revenue went down in December, possibly due to less cases or it being early in the month.
 
 ## Author
 Koryn Bedwell

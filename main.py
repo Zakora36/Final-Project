@@ -1,8 +1,9 @@
+import matplotlib.pyplot as plt
 
 transactions = []
 client_hours = {}
 
-
+#---- Loads in cases-----
 def load_cases():
     global case_info
     case_info = {}
@@ -26,6 +27,7 @@ def load_cases():
 
     return case_info
 
+# ---- Calculate Amount -----
 def billing_calculation(case_number, hours):
 
     rate = case_info[case_number]["Billing Rate"]
@@ -34,13 +36,14 @@ def billing_calculation(case_number, hours):
 
     return amount
 
+#----- Load Transactions -----
 def load_transactions():
     global transactions
     transactions = []
 
     try:
         with open("transactions.csv", "r") as file:
-            next(file)  # Skip the header
+            next(file)  # Skips header
 
             for line in file:
                 line = line.strip()
@@ -60,6 +63,8 @@ def load_transactions():
 
     return transactions
 
+
+#------ Record Transaction ------
 def record_transaction():
 
     case_number = input("Enter the case number: ")
@@ -84,11 +89,11 @@ def record_transaction():
 
     description = input("Enter a description of the work: ")
 
-    # Calculate the billing amount
+    #-Calc Amount-
     rate = case_info[case_number]["Billing Rate"]
     amount = hours * rate
 
-    # Create the transaction dictionary
+    #- transaction dictionary -
     transaction = {
         "Case Number": case_number,
         "Date": date,
@@ -97,14 +102,13 @@ def record_transaction():
         "Amount": amount
     }
 
-    # Add transaction to the list
     transactions.append(transaction)
 
     print("Transaction recorded successfully!")
     print(f"Total amount billed: ${amount:.2f}")
 
 
-
+ #------ View Transactions ------
 def view_transactions():
 
     if not transactions:
@@ -120,7 +124,7 @@ def view_transactions():
         print(f"Amount: ${transaction['Amount']:.2f}")
 
 
-
+# --- Saves Cases ----
 def save_cases():
     with open("cases.csv", "w") as file:
 
@@ -139,6 +143,7 @@ def save_cases():
     print("Cases saved successfully!")
 
 
+#---- Saves Transactions -----
 
 def save_transactions():
     with open("transactions.csv", "w") as file:
@@ -159,7 +164,7 @@ def save_transactions():
 
     print("Transactions saved successfully!")
 
-#Shows the clients info from dictionary
+# ---- Shows Client info
 def show_clients():
     print("\n======= CLIENT LIST =======")
 
@@ -170,6 +175,7 @@ def show_clients():
         print(f"Billing Rate: ${details['Billing Rate']:.2f}")
 
 
+# --- Gen Text Report ---
 def report():
     if not transactions:
         print("No transactions available to generate a report.")
@@ -199,7 +205,7 @@ def report():
     # Calculate averages
     total_transactions = len(transactions)
     average_transaction = total_revenue / total_transactions
-#---------------------------------------------
+
     print("\n======= LEGAL BILLING REPORT =======")
     print(f"Total Transactions: {total_transactions}")
     print(f"Total Hours: {total_hours:.2f}")
@@ -217,8 +223,61 @@ def report():
 
 
 
+#----- Charts! -----
 
+def billing_charts():
 
+    if not transactions:
+        print("No transactions available to create charts.")
+        return
+
+    case_revenue = {}
+    daily_revenue = {}
+    cases = []
+    revenue = []
+
+    for transaction in transactions:
+        case_number = transaction["Case Number"]
+        amount = transaction["Amount"]
+
+        if case_number not in cases:
+            cases.append(case_number)
+            revenue.append(amount)
+        else:
+            index = cases.index(case_number)
+            revenue[index] = revenue[index] + amount
+
+    # --- Chart 1 ---
+    plt.figure()
+    plt.bar(cases, revenue)
+    plt.title("Revenue by Case")
+    plt.xlabel("Case Number")
+    plt.ylabel("Revenue ($)")
+    plt.savefig("revenue_by_case.png")
+    plt.show()   
+
+    dates = []
+    revenue = []
+
+    for transaction in transactions:
+        date = transaction["Date"]
+        amount = transaction["Amount"]
+
+        if date not in dates:
+            dates.append(date)
+            revenue.append(amount)
+        else:
+            index = dates.index(date)
+            revenue[index] = revenue[index] + amount
+
+    # --- Chart 2 ---
+    plt.figure()
+    plt.plot(dates, revenue, marker="o")
+    plt.title("Revenue Over Time")
+    plt.xlabel("Date")
+    plt.ylabel("Revenue ($)")
+    plt.savefig("revenue_over_time.png") 
+    plt.show()
 
 
 #Display the menu options to user    
@@ -232,7 +291,7 @@ def show_menu():
     print("6. Show Monthly report")
     print("7. Start New Month")
     print("8. View Previous Month")
-    print("9. Show Annual Billing Report")
+    print("9. Show Chart")
     print("10. Run 30-Day Billing Simulation")
     print("11. Save and Exit")
 
@@ -263,7 +322,7 @@ while True:
     elif menu_option == "8":
         print("Coming soon")  
     elif menu_option == "9":
-        print("Coming soon")  
+        billing_charts()  
     elif menu_option == "10":
         print("Coming soon")
     elif menu_option == "11":
@@ -276,3 +335,4 @@ while True:
 
 #Need add client button 
 #need update client button
+#Update Menu Options 
