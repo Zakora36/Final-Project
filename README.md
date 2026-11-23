@@ -29,18 +29,20 @@ How much gross billable revenue has the firm generated this month, and how does 
 ## Files
 - 'main.py' - runs menu
 - 'cases.csv' - case data
-- 'reports.py' - In progress (report functions)
+- 'reports.py' - Charts and report data functions
 - 'simulation.py'- In progress (simulation functions)
 - 'transactions.csv' - transaction data
 - 'revenue_by_case.png' - Chart comparing revenue earned between cases
 - 'revenue_over_time.png' - Chart showing the progression of the lawfirms revenue
+- 'save_update_functions.py' - Functions for saving and updating
+- 'information_functions.py' - Functions for loading and viewing info
 
 ## Charts
 ![Compares revenue between cases](revenue_by_case.png)
 Case #CR-23455 has made more revenue then the two others thus far, could depend on type of case, location, or billing rate.
 
 ![Progression of revenue over time](revenue_over_time.png)
-The revenue went down in December, possibly due to less cases or it being early in the month.
+The revenue went up at the end of November. 
 
 ## Author
 Koryn Bedwell
