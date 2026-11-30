@@ -9,6 +9,7 @@
 import random
 import information_functions as info_fn
 import save_update_functions as save_fn
+import matplotlib.pyplot as plt
 import months
 
 WORKDAYS_IN_MONTH = 20                   
@@ -104,3 +105,15 @@ def run_simulation():
     else:
         for month_label, revenue in past.items():
             print("  " + month_label + ": $" + format(revenue, ",.2f"))
+
+        # Chart
+    plt.figure()
+    plt.bar(labels, results)
+    plt.axhline(MONTHLY_GOAL, color="red", linestyle="--", label="Monthly goal")
+    plt.title("Average Monthly Revenue by Billable Hours per Day")
+    plt.xlabel("Billable Hours per Day (min-max)")
+    plt.ylabel("Avg Monthly Revenue ($)")
+    plt.legend()
+    plt.savefig("simulation_results.png")
+    plt.show()
+        
