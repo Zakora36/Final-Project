@@ -44,7 +44,7 @@ while True:
     elif menu_option == "7":
         reports.billing_charts()  
     elif menu_option == "8":
-        simulation.run_single_month()
+        simulation.run_simulation()
     elif menu_option == "9":
         print("Menu Closed")  
         save_fn.save_cases()
