@@ -1,0 +1,103 @@
+Case Number,Date,Hours,Description,Amount
+#CR-27552,2026-10-01,2.0,Client meeting,250.0
+#CR-4481,2026-10-01,1.0,Court appearance,100.0
+#CR-52856,2026-10-01,2.0,Prepared for hearing,200.0
+#TK-15299,2026-10-01,1.0,Filed motion to dismiss,90.0
+#TK-32801,2026-10-01,0.5,Court appearance,45.0
+#TK-54194,2026-10-01,0.5,Filed motion to dismiss,50.0
+#TK-60135,2026-10-01,0.5,Reviewed citation,50.0
+#TK-86843,2026-10-01,0.5,Filed motion to dismiss,45.0
+#CR-12211,2026-10-02,0.5,Court appearance,50.0
+#CR-52856,2026-10-02,1.0,Court appearance,100.0
+#TK-21524,2026-10-02,1.5,Filed motion to dismiss,150.0
+#TK-48243,2026-10-02,1.5,Reviewed citation,120.0
+#TK-54892,2026-10-02,0.5,Filed motion to dismiss,40.0
+#CR-2101,2026-10-05,1.0,Court appearance,100.0
+#CR-73417,2026-10-05,1.0,Reviewed police report,150.0
+#TK-21524,2026-10-05,2.0,Filed motion to dismiss,200.0
+#TK-32801,2026-10-05,1.5,Reviewed citation,135.0
+#CR-52856,2026-10-06,1.0,Prepared for hearing,100.0
+#CR-96335,2026-10-06,2.0,Client meeting,200.0
+#DR-3789,2026-10-06,1.0,Court appearance,150.0
+#CR-28515,2026-10-07,0.5,Plea negotiation,62.5
+#CR-49743,2026-10-07,1.0,Client meeting,125.0
+#CR-99133,2026-10-07,0.5,Court appearance,50.0
+#DR-3789,2026-10-07,1.5,Client consultation,225.0
+#TK-49999,2026-10-07,2.0,Client consultation,200.0
+#TK-54892,2026-10-07,0.5,Filed motion to dismiss,40.0
+#TK-72891,2026-10-07,1.0,Client consultation,100.0
+#TK-99491,2026-10-07,0.5,Reviewed citation,50.0
+#CR-73417,2026-10-08,2.0,Filed discovery request,300.0
+#CV-43686,2026-10-08,2.0,Drafted complaint,350.0
+#TK-11391,2026-10-08,1.5,Filed motion to dismiss,135.0
+#TK-46440,2026-10-08,0.5,Negotiated with prosecutor,40.0
+#CR-12211,2026-10-09,0.5,Plea negotiation,50.0
+#CR-2101,2026-10-09,1.0,Filed discovery request,100.0
+#CR-96211,2026-10-09,2.0,Reviewed police report,250.0
+#TK-11924,2026-10-09,0.5,Reviewed citation,40.0
+#TK-3732,2026-10-09,0.5,Court appearance,40.0
+#TK-66193,2026-10-09,0.5,Filed motion to dismiss,40.0
+#CR-88886,2026-10-12,0.5,Plea negotiation,62.5
+#CR-96335,2026-10-12,3.0,Prepared for hearing,300.0
+#DR-78345,2026-10-12,0.5,Reviewed financial disclosures,100.0
+#TK-17255,2026-10-12,0.5,Negotiated with prosecutor,40.0
+#CR-89319,2026-10-13,1.0,Reviewed police report,150.0
+#CR-96335,2026-10-13,4.0,Filed discovery request,400.0
+#CV-63344,2026-10-13,0.5,Drafted complaint,87.5
+#TK-17255,2026-10-13,1.5,Filed motion to dismiss,120.0
+#TK-66193,2026-10-13,1.0,Reviewed citation,80.0
+#CR-73417,2026-10-14,0.5,Prepared for hearing,75.0
+#CR-99133,2026-10-14,0.5,Plea negotiation,50.0
+#DR-78345,2026-10-14,1.0,Client consultation,200.0
+#TK-20342,2026-10-14,0.5,Reviewed citation,40.0
+#TK-50868,2026-10-14,2.0,Client consultation,160.0
+#CR-25178,2026-10-15,1.5,Court appearance,187.5
+#CR-52856,2026-10-15,0.5,Prepared for hearing,50.0
+#CV-15044,2026-10-15,0.5,Filed motion,87.5
+#CR-1926,2026-10-16,1.5,Filed discovery request,150.0
+#CR-27552,2026-10-16,0.5,Prepared for hearing,62.5
+#CR-3677,2026-10-16,0.5,Client meeting,50.0
+#CR-73417,2026-10-16,1.0,Prepared for hearing,150.0
+#CR-96335,2026-10-16,0.5,Filed discovery request,50.0
+#DR-78345,2026-10-16,0.5,Mediation session,100.0
+#TK-15299,2026-10-16,0.5,Reviewed citation,45.0
+#TK-54194,2026-10-16,2.0,Court appearance,200.0
+#CR-12211,2026-10-19,1.5,Reviewed police report,150.0
+#CR-1234,2026-10-19,2.0,Prepared for hearing,160.0
+#CR-4481,2026-10-19,1.5,Plea negotiation,150.0
+#TK-12906,2026-10-19,3.0,Court appearance,300.0
+#CR-3677,2026-10-20,0.5,Prepared for hearing,50.0
+#CR-89319,2026-10-20,1.5,Client meeting,225.0
+#CR-98251,2026-10-20,0.5,Filed discovery request,62.5
+#TK-12906,2026-10-20,2.0,Client consultation,200.0
+#TK-20342,2026-10-20,1.5,Negotiated with prosecutor,120.0
+#TK-24529,2026-10-20,1.0,Negotiated with prosecutor,90.0
+#CR-4481,2026-10-21,1.0,Filed discovery request,100.0
+#CR-88002,2026-10-21,1.5,Court appearance,150.0
+#CR-88886,2026-10-21,1.0,Filed discovery request,125.0
+#CR-96434,2026-10-21,0.5,Plea negotiation,40.0
+#TK-11579,2026-10-21,1.0,Negotiated with prosecutor,100.0
+#TK-17255,2026-10-21,0.5,Filed motion to dismiss,40.0
+#TK-20342,2026-10-21,0.5,Court appearance,40.0
+#TK-72891,2026-10-21,1.5,Negotiated with prosecutor,150.0
+#TK-15299,2026-10-22,1.5,Reviewed citation,135.0
+#TK-50868,2026-10-22,1.0,Reviewed citation,80.0
+#TK-66193,2026-10-22,1.0,Client consultation,80.0
+#CR-96434,2026-10-23,1.0,Prepared for hearing,80.0
+#CV-41422,2026-10-23,1.0,Reviewed discovery,175.0
+#TK-21524,2026-10-23,2.5,Client consultation,250.0
+#TK-24529,2026-10-23,3.0,Negotiated with prosecutor,270.0
+#TK-60135,2026-10-23,0.5,Negotiated with prosecutor,50.0
+#CR-95331,2026-10-26,1.0,Filed discovery request,150.0
+#TK-45678,2026-10-26,3.0,Negotiated with prosecutor,240.0
+#TK-11391,2026-10-27,0.5,Negotiated with prosecutor,45.0
+#TK-17255,2026-10-27,1.5,Negotiated with prosecutor,120.0
+#TK-20342,2026-10-27,1.5,Reviewed citation,120.0
+#TK-27192,2026-10-27,3.0,Court appearance,300.0
+#TK-49999,2026-10-27,1.0,Reviewed citation,100.0
+#CR-48777,2026-10-28,0.5,Court appearance,75.0
+#TK-11924,2026-10-28,2.5,Client consultation,200.0
+#TK-13807,2026-10-28,1.5,Court appearance,150.0
+#TK-24529,2026-10-28,0.5,Negotiated with prosecutor,45.0
+#TK-60135,2026-10-28,0.5,Filed motion to dismiss,50.0
+#TK-66193,2026-10-28,0.5,Client consultation,40.0
