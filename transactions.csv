@@ -1,4 +1,14 @@
 Case Number,Date,Hours,Description,Amount
-#TK-46440,2026-11-01,2.0,COP,160.0
-#CR-1234,2026-11-02,4.0,Mediation,320.0
-#TK-45678,2026-11-03,8.0,Trial,640.0
+#TK-46440,2026-11-01,2.0,COP,160.00
+#CR-1234,2026-11-02,4.0,Mediation,320.00
+#TK-45678,2026-11-03,8.0,Trial,640.00
+#DR-78345,2026-11-04,2.0,Drafted petition,400.00
+#DR-3789,2026-11-04,6.0,Mediation,900.00
+#CR-96486,2026-11-05,2.0,Police report review,200.00
+#CR-99838,2026-11-06,1.0,Mediation,125.00
+#CR-97959,2026-11-09,5.0,Plea negotiation,400.00
+#CR-25386,2026-11-09,2.0,Mediation,160.00
+#CR-50193,2026-11-10,1.0,Mediation,125.00
+#TK-15299,2026-11-11,1.5,Citation review,135.00
+#CR-32218,2026-11-12,1.0,Client meeting,125.00
+#CR-45976,2026-11-13,2.0,Court appearance,200.00

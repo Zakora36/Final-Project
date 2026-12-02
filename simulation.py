@@ -27,7 +27,7 @@ def get_rates():
         rates.append(details["Billing Rate"])
     return rates
 
-#Month sim
+#simulate months
 def simulate_month(min_hours, max_hours, rates):
     revenue = 0
     for day in range(WORKDAYS_IN_MONTH):
@@ -36,6 +36,7 @@ def simulate_month(min_hours, max_hours, rates):
         revenue = revenue + hours * rate
     return revenue
 
+#simulate a single month
 def run_single_month():
     rates = get_rates()
     if len(rates) == 0:
@@ -52,13 +53,14 @@ def run_single_month():
     print()
     print(f"Monthly goal: ${MONTHLY_GOAL:,}")
 
+#Calculating the average revenue for the sim
 def average_revenue(min_hours, max_hours, rates, trials):
     total = 0
     for trial in range(trials):
         total = total + simulate_month(min_hours, max_hours, rates)
     return total / trials
 
-
+#Designed simulation
 def run_simulation():
     rates = get_rates()
     if len(rates) == 0:

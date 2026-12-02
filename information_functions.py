@@ -6,6 +6,7 @@ import reports
 
 
 #----- Load Transactions -----
+#imports the transactions into the app for the code to run on
 def load_transactions():
     save_fn.transactions.clear()
 

@@ -7,11 +7,27 @@ Newly established lawfirm needs a more efficent and accurate way to record the t
 How much gross billable revenue has the firm generated this month, and how does it compare to previous months? What is the optimal amount of hours the firms lawyer should work in a day to obtain a goal of $15,000 in monthly revenue?
 
 ## How to Run
-1. Open the project folder in Visual Studio Code.
-2. Make sure Python is installed.
-3. Run 'main.py'
-4. Choose an option from the main menu.
-5. Select Save and Exit when finished to preserve your information.
+
+1. Clone the repository:
+
+   ```
+   git clone https://github.com/Zakora36/Final-Project.git
+   cd Final-Project
+   ```
+
+2. Install the libraries this app uses:
+
+   ```
+   pip install matplotlib
+   ```
+
+3. Run the app (use `python3` on a Mac):
+
+   ```
+   python main.py
+   ```
+
+4. Choose an option from the menu. Choose 9 to save and exit.
 
 ## Menu Options
 1. Show Client List

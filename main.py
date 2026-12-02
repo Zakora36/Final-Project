@@ -1,4 +1,6 @@
-
+#==========================
+# Main module
+#==========================
 import save_update_functions as save_fn
 import information_functions as info_fn
 import reports
@@ -23,6 +25,7 @@ def show_menu():
     
 info_fn.load_cases()
 info_fn.load_transactions()
+
 
 while True:
     show_menu()
